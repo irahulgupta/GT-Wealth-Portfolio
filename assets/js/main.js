@@ -217,6 +217,19 @@
     }, 700);
   });
 
+  /* ------------------------------------------- image fallback (founder photo) */
+  // Swap to the placeholder art if the real photo is not present yet.
+  $$('img[data-fallback]').forEach((img) => {
+    const useFallback = () => {
+      if (img.dataset.fallbackApplied) return;
+      img.dataset.fallbackApplied = 'true';
+      img.src = img.dataset.fallback;
+    };
+    img.addEventListener('error', useFallback);
+    // covers the case where the error fired before this script ran
+    if (img.complete && img.naturalWidth === 0) useFallback();
+  });
+
   /* ------------------------------------------------------------- footer year */
   const year = $('#year');
   if (year) year.textContent = new Date().getFullYear();

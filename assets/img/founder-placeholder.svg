@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Founder photo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#152a56"/>
+      <stop offset="55%" stop-color="#0a1834"/>
+      <stop offset="100%" stop-color="#060f24"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="34%" r="46%">
+      <stop offset="0%" stop-color="#d6b260" stop-opacity=".34"/>
+      <stop offset="100%" stop-color="#d6b260" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="figure" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a5891" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#22406f" stop-opacity=".95"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0v64" fill="none" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <rect width="800" height="1000" fill="url(#halo)"/>
+
+  <!-- silhouette -->
+  <g>
+    <circle cx="400" cy="360" r="132" fill="url(#figure)"/>
+    <path d="M170 1000c0-148 103-262 230-262s230 114 230 262z" fill="url(#figure)"/>
+  </g>
+
+  <!-- gold arc accent -->
+  <circle cx="400" cy="360" r="176" fill="none" stroke="#d6b260" stroke-opacity=".5" stroke-width="3"
+          stroke-dasharray="18 14" stroke-linecap="round"/>
+
+  <!-- caption -->
+  <g font-family="Manrope, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="400" y="622" fill="#d6b260" font-size="30" font-weight="700" letter-spacing="5">FOUNDER PHOTO</text>
+    <text x="400" y="666" fill="#7d8ba7" font-size="23" font-weight="500">
+      replace assets/img/founder.jpg
+    </text>
+  </g>
+</svg>
